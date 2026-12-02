@@ -746,7 +746,7 @@
 - name: 粤海投资
   code: 00270.HK
   category: 公用事业/水务综合
-  buy_price: 7.6
+  buy_price: 6
 - name: 中国平安
   code: 02318.HK
   category: 金融/保险
@@ -1117,10 +1117,6 @@
   code: 603129.SH
   category: 消费/摩托车
   buy_price: 250
-- name: 东方雨虹
-  code: 002271.SZ
-  category: 周期/建材
-  buy_price: 10.2
 - name: 中国石油
   code: 601857.SH
   category: 周期/油气
