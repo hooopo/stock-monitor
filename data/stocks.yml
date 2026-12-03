@@ -303,14 +303,6 @@
   code: 600188.SH
   category: 周期/煤炭
   buy_price: 15.2
-- name: 腾讯控股
-  code: 00700.HK
-  category: 科技/互联网
-  buy_price: 410
-- name: 阿里巴巴-SW
-  code: 09988.HK
-  category: 科技/互联网
-  buy_price: 100.00
 - name: 三一重工
   code: 600031.SH
   category: 周期/机械
@@ -399,26 +391,6 @@
   code: 600970.SH
   category: 周期/建材
   buy_price: 7.5
-- name: 中芯国际
-  code: 688981.SH
-  category: 科技/半导体
-  buy_price: 40
-- name: 中微公司
-  code: 688012.SH
-  category: 科技/半导体
-  buy_price: 125
-- name: 北方华创
-  code: 002371.SZ
-  category: 科技/半导体
-  buy_price: 430
-- name: 拓荆科技
-  code: 688072.SH
-  category: 科技/半导体
-  buy_price: 140
-- name: 华海清科
-  code: 688120.SH
-  category: 科技/半导体
-  buy_price: 70
 - name: 长电科技
   code: 600584.SH
   category: 科技/封测
@@ -435,10 +407,6 @@
   code: 002179.SZ
   category: 军工/连接器
   buy_price: 27.50
-- name: 宁德时代
-  code: 300750.SZ
-  category: 科技/新能源
-  buy_price: 265
 - name: 牧原股份
   code: 002714.SZ
   category: 消费/农业
@@ -447,50 +415,22 @@
   code: 688235.SH
   category: 医药/创新药
   buy_price: 210
-- name: 联影医疗
-  code: 688271.SH
-  category: 医药/器械
-  buy_price: 64
 - name: 迈瑞医疗
   code: 300760.SZ
   category: 医药/器械
   buy_price: 150
-- name: 寒武纪
-  code: 688256.SH
-  category: 科技/AI芯片
-  buy_price: 500
 - name: 科大讯飞
   code: 002230.SZ
   category: 科技/AI应用
   buy_price: 30.5
-- name: 海光信息
-  code: 688041.SH
-  category: 科技/芯片
-  buy_price: 95
 - name: 龙芯中科
   code: 688047.SH
   category: 科技/芯片
   buy_price: 35
-- name: 华大九天
-  code: 301269.SZ
-  category: 科技/EDA
-  buy_price: 32
 - name: 汇川技术
   code: 300124.SZ
   category: 周期/机械
   buy_price: 49
-- name: 新易盛
-  code: 300502.SZ
-  category: 科技/光模块
-  buy_price: 195
-- name: 中际旭创
-  code: 300308.SZ
-  category: 科技/光模块
-  buy_price: 550
-- name: 天孚通信
-  code: 300394.SZ
-  category: 科技/光模块
-  buy_price: 85
 - name: 海康威视
   code: 002415.SZ
   category: 科技/安防
@@ -591,10 +531,6 @@
   code: 01038.HK
   category: 基建/公用
   buy_price: 57.50
-- name: 汇丰控股
-  code: 00005.HK
-  category: 银行
-  buy_price: 130.00
 - name: 中银香港
   code: 02388.HK
   category: 银行
@@ -727,10 +663,6 @@
   code: 06690.HK
   category: 消费/家电
   buy_price: 19
-- name: 宁德时代
-  code: 03750.HK
-  category: 科技/新能源
-  buy_price: 313
 - name: 江苏恒瑞医药
   code: 01276.HK
   category: 医药/创新药
@@ -823,10 +755,6 @@
   code: 002262.SZ
   category: 医药/创新药
   buy_price: 19.8
-- name: 凯莱英
-  code: 002821.SZ
-  category: 医药/CRO
-  buy_price: 135
 - name: 阳光电源
   code: 300274.SZ
   category: 科技/新能源
@@ -945,10 +873,6 @@
   code: 002533.SZ
   category: 一次设备/电线电缆
   buy_price: 9.8
-- name: 药明康德
-  code: 603259.SH
-  category: 医药/CXO
-  buy_price: 141
 - name: 三七互娱
   code: 002555.SZ
   category: 传媒/游戏
@@ -1017,14 +941,6 @@
   code: 600009.SH
   category: 公用事业/机场
   buy_price: 21.3
-- name: 山西汾酒
-  code: 600809.SH
-  category: 消费/白酒
-  buy_price: 108
-- name: 百胜中国
-  code: 09987.HK
-  category: 消费/餐饮
-  buy_price: 315
 - name: 太阳纸业
   code: 002078.SZ
   category: 周期/造纸
@@ -1113,10 +1029,6 @@
   code: 688266.SH
   category: 医药/创新药
   buy_price: 79
-- name: 春风动力
-  code: 603129.SH
-  category: 消费/摩托车
-  buy_price: 250
 - name: 中国石油
   code: 601857.SH
   category: 周期/油气
@@ -1233,18 +1145,6 @@
   code: 600150.SH
   category: 军工/船舶
   buy_price: 35
-- name: 胜宏科技
-  code: 300476.SZ
-  category: 科技/PCB
-  buy_price: 120
-- name: 澜起科技
-  code: 688008.SH
-  category: 科技/半导体
-  buy_price: 125
-- name: 兆易创新
-  code: 603986.SH
-  category: 科技/半导体
-  buy_price: 270
 - name: 东方财富
   code: 300059.SZ
   category: 金融/券商
@@ -1305,14 +1205,6 @@
   code: 600893.SH
   category: 军工/航空
   buy_price: 18
-- name: 东鹏饮料
-  code: 605499.SH
-  category: 消费/食品
-  buy_price: 105
-- name: 东鹏饮料
-  code: 09980.HK
-  category: 消费/食品
-  buy_price: 95
 - name: 北大荒
   code: 600598.SH
   category: 消费/农业
@@ -1329,10 +1221,6 @@
   code: 600570.SH
   category: 科技/软件
   buy_price: 12.5
-- name: 同花顺
-  code: 300033.SZ
-  category: 科技/软件
-  buy_price: 120
 - name: 青岛啤酒
   code: 600600.SH
   category: 消费/食品
