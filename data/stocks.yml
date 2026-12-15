@@ -933,10 +933,6 @@
   code: 000975.SZ
   category: 周期/有色
   buy_price: 19
-- name: 科德数控
-  code: 688305.SH
-  category: 科技/高端制造
-  buy_price: 34
 - name: 上海机场
   code: 600009.SH
   category: 公用事业/机场
@@ -945,14 +941,6 @@
   code: 002078.SZ
   category: 周期/造纸
   buy_price: 13
-- name: 沪电股份
-  code: 002463.SZ
-  category: 科技/PCB
-  buy_price: 75
-- name: 亿联网络
-  code: 300628.SZ
-  category: 科技/通信设备
-  buy_price: 36
 - name: 华鲁恒升
   code: 600426.SH
   category: 周期/化工
@@ -989,10 +977,6 @@
   code: 300910.SZ
   category: 周期/化工
   buy_price: 19
-- name: 传音控股
-  code: 688036.SH
-  category: 科技/消费电子
-  buy_price: 41
 - name: 龙佰集团
   code: 002601.SZ
   category: 周期/化工
@@ -1049,14 +1033,6 @@
   code: 600177.SH
   category: 消费/服装
   buy_price: 7.5
-- name: 固德威
-  code: 688390.SH
-  category: 科技/新能源
-  buy_price: 41
-- name: 德业股份
-  code: 605117.SH
-  category: 科技/新能源
-  buy_price: 72
 - name: 宁波韵升
   code: 600366.SH
   category: 周期/有色
@@ -1085,14 +1061,6 @@
   code: 002293.SZ
   category: 消费/家纺
   buy_price: 9.6
-- name: 东山精密
-  code: 002384.SZ
-  category: 科技/PCB
-  buy_price: 80
-- name: 长鑫科技
-  code: 688825.SH
-  category: 科技/半导体
-  buy_price: 30
 - name: 京能电力
   code: 600578.SH
   category: 电力/火电
@@ -1101,10 +1069,6 @@
   code: 600111.SH
   category: 周期/有色
   buy_price: 19
-- name: 国科军工
-  code: 688543.SH
-  category: 军工/军工
-  buy_price: 30
 - name: 中国化学
   code: 601117.SH
   category: 建筑/工程
@@ -1117,30 +1081,10 @@
   code: 002948.SZ
   category: 银行/城商行
   buy_price: 5.3
-- name: 华虹宏力
-  code: 01347.HK
-  category: 科技/半导体
-  buy_price: 59
 - name: 申通快递
   code: 002468.SZ
   category: 交通运输/快递
   buy_price: 13.5
-- name: TCL科技
-  code: 000100.SZ
-  category: 科技/面板
-  buy_price: 4.1
-- name: 天华新能
-  code: 300390.SZ
-  category: 科技/新能源
-  buy_price: 32
-- name: 生益科技
-  code: 600183.SH
-  category: 科技/PCB
-  buy_price: 72
-- name: 鹏鼎控股
-  code: 002938.SZ
-  category: 科技/PCB
-  buy_price: 39
 - name: 中国船舶
   code: 600150.SH
   category: 军工/船舶
@@ -1149,10 +1093,6 @@
   code: 300059.SZ
   category: 金融/券商
   buy_price: 17.2
-- name: 立讯精密
-  code: 002475.SZ
-  category: 科技/消费电子
-  buy_price: 42
 - name: 中信证券
   code: 600030.SH
   category: 金融/券商
@@ -1181,10 +1121,6 @@
   code: 601800.SH
   category: 建筑/工程
   buy_price: 5.6
-- name: 亿纬锂能
-  code: 300014.SZ
-  category: 科技/新能源
-  buy_price: 45
 - name: 天津港
   code: 600717.SH
   category: 公用事业/港口
@@ -1217,10 +1153,6 @@
   code: 002507.SZ
   category: 消费/食品
   buy_price: 10.5
-- name: 恒生电子
-  code: 600570.SH
-  category: 科技/软件
-  buy_price: 12.5
 - name: 青岛啤酒
   code: 600600.SH
   category: 消费/食品
@@ -1317,10 +1249,6 @@
   code: 00668.HK
   category: 科技/消费电子
   buy_price: 96
-- name: 绿联科技
-  code: 301606.SZ
-  category: 科技/消费电子
-  buy_price: 48
 - name: 佐力药业
   code: 300181.SZ
   category: 医药/中药
