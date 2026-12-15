@@ -462,7 +462,7 @@
 - name: 中国海油
   code: 600938.SH
   category: 能源/油气开采
-  buy_price: 27.5
+  buy_price: 23.4
 - name: 杰瑞股份
   code: 002353.SZ
   category: 能源/油气设备
@@ -670,7 +670,7 @@
 - name: 中国海洋石油
   code: 00883.HK
   category: 能源/油气开采
-  buy_price: 20
+  buy_price: 19.68
 - name: 福耀玻璃
   code: 03606.HK
   category: 周期/汽车
