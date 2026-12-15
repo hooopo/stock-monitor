@@ -74,7 +74,7 @@
 - name: 紫金矿业
   code: 601899.SH
   category: 周期/有色
-  buy_price: 27.5
+  buy_price: 22.8
 - name: 宝钢股份
   code: 600019.SH
   category: 周期/钢铁
@@ -634,7 +634,7 @@
 - name: 紫金矿业
   code: 02899.HK
   category: 周期/有色
-  buy_price: 26.00
+  buy_price: 23.9
 - name: 洛阳栾川钼业集团
   code: 03993.HK
   category: 周期/有色
