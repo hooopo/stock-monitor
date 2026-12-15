@@ -126,7 +126,7 @@
 - name: 云铝股份
   code: '000807.SZ'
   category: 周期/有色
-  buy_price: 23.5
+  buy_price: 21.4
 - name: 川投能源
   code: 600674.SH
   category: 电力/水电
@@ -490,7 +490,7 @@
 - name: 神火股份
   code: 000933.SZ
   category: 周期/煤炭铝电
-  buy_price: 22.5
+  buy_price: 20.5
 - name: 中国平安
   code: 601318.SH
   category: 金融/保险

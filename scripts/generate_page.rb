@@ -7,6 +7,7 @@ require "date"
 
 STOCKS_YAML = File.expand_path("../data/stocks.yml", __dir__)
 INDEX_HTML = File.expand_path("../public/index.html", __dir__)
+PDF_DIR = File.expand_path("../public/pdf", __dir__)
 TEMPLATE_ERB = <<~ERB
 <!DOCTYPE html>
 <html lang="zh-CN">
@@ -384,6 +385,26 @@ tr.hidden { display: none; }
   line-height: 1.4;
   vertical-align: middle;
 }
+.pdf-link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dashed var(--text-muted);
+}
+.pdf-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.pdf-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--blue-soft);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 0 4px;
+  margin-left: 4px;
+  line-height: 1.5;
+  vertical-align: middle;
+}
 @media (prefers-color-scheme: dark) {
   .satellite-badge {
     color: #c4b5fd;
@@ -678,7 +699,7 @@ tr.hidden { display: none; }
   data-satellite="<%= s['satellite'] ? '1' : '0' %>"
 >
   <td class="stock-cell">
-    <div class="name"><%= s['name'] %><% if s['satellite'] %><span class="satellite-badge" title="卫星仓（高波动/成长风格，非核心红利持仓）">🛰 卫星</span><% end %></div>
+    <div class="name"><% if pdf_available?(s['code']) %><a class="pdf-link" href="pdf/<%= s['code'] %>.pdf" target="_blank" rel="noopener" title="查看 PDF 分析文档"><%= s['name'] %><span class="pdf-badge">PDF</span></a><% else %><%= s['name'] %><% end %><% if s['satellite'] %><span class="satellite-badge" title="卫星仓（高波动/成长风格，非核心红利持仓）">🛰 卫星</span><% end %></div>
     <div class="code"><%= s['code'] %></div>
   </td>
   <td><span class="cat"><%= s['category'] %></span></td>
@@ -1532,6 +1553,10 @@ CORE_CATEGORY_PREFIXES = [
 
 def satellite_category?(category)
   CORE_CATEGORY_PREFIXES.none? { |p| category.start_with?(p) }
+end
+
+def pdf_available?(code)
+  File.file?(File.join(PDF_DIR, "#{code}.pdf"))
 end
 
 def calc_stats(stocks)

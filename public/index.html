@@ -374,6 +374,26 @@ tr.hidden { display: none; }
   line-height: 1.4;
   vertical-align: middle;
 }
+.pdf-link {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dashed var(--text-muted);
+}
+.pdf-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.pdf-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--blue-soft);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 0 4px;
+  margin-left: 4px;
+  line-height: 1.5;
+  vertical-align: middle;
+}
 @media (prefers-color-scheme: dark) {
   .satellite-badge {
     color: #c4b5fd;
@@ -538,7 +558,7 @@ tr.hidden { display: none; }
 <div class="header">
   <h1>📈 股票监控榜</h1>
   <div class="meta">
-    <span id="updateTime">更新时间: 2026-12-15 17:26:08 (UTC+8)</span>
+    <span id="updateTime">更新时间: 2026-12-15 19:51:17 (UTC+8)</span>
     &nbsp;·&nbsp;
     共 336 只股票
   </div>
