@@ -690,7 +690,7 @@
 - name: 新华保险
   code: 01336.HK
   category: 金融/保险
-  buy_price: 38
+  buy_price: 34
 - name: 中国人寿
   code: 02628.HK
   category: 金融/保险
