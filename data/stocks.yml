@@ -1337,3 +1337,11 @@
   code: 002223.SZ
   category: 医药/器械
   buy_price: 24
+- name: 奥普科技
+  code: 603551.SH
+  category: 消费/家电
+  buy_price: 7.6
+- name: 富维股份
+  code: 600742.SH
+  category: 周期/汽车零部件
+  buy_price: 6.18
