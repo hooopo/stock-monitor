@@ -506,7 +506,7 @@
 - name: 中银香港
   code: 02388.HK
   category: 银行
-  buy_price: 42.00
+  buy_price: 37.5
 - name: 建设银行
   code: 00939.HK
   category: 银行
