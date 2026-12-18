@@ -363,10 +363,6 @@
   code: 000333.SZ
   category: 消费/家电
   buy_price: 76.00
-- name: 时代电气
-  code: 03898.HK
-  category: 科技/电子
-  buy_price: 27
 - name: 皖能电力
   code: 000543.SZ
   category: 电力/综合能源
@@ -391,10 +387,6 @@
   code: 600970.SH
   category: 周期/建材
   buy_price: 7.5
-- name: 长电科技
-  code: 600584.SH
-  category: 科技/封测
-  buy_price: 30
 - name: 国电南瑞
   code: 600406.SH
   category: 电力设备/电网自动化
@@ -419,22 +411,10 @@
   code: 300760.SZ
   category: 医药/器械
   buy_price: 150
-- name: 科大讯飞
-  code: 002230.SZ
-  category: 科技/AI应用
-  buy_price: 30.5
-- name: 龙芯中科
-  code: 688047.SH
-  category: 科技/芯片
-  buy_price: 35
 - name: 汇川技术
   code: 300124.SZ
   category: 周期/机械
   buy_price: 49
-- name: 海康威视
-  code: 002415.SZ
-  category: 科技/安防
-  buy_price: 31
 - name: 海天味业
   code: 603288.SH
   category: 消费/食品
@@ -479,10 +459,6 @@
   code: 002508.SZ
   category: 消费/家电
   buy_price: 13.8
-- name: 京东方A
-  code: 000725.SZ
-  category: 科技/面板显示
-  buy_price: 3.7
 - name: 山东黄金
   code: 600547.SH
   category: 黄金有色
@@ -511,10 +487,6 @@
   code: 601319.SH
   category: 金融/保险
   buy_price: 7.2
-- name: 港灯-SS
-  code: 02638.HK
-  category: 电力/公用
-  buy_price: 6
 - name: 华润电力
   code: 00836.HK
   category: 电力/公用
@@ -618,7 +590,7 @@
 - name: 中国神华能源
   code: 01088.HK
   category: 周期/煤炭
-  buy_price: 39
+  buy_price: 36
 - name: 兖矿能源
   code: 01171.HK
   category: 周期/煤炭
@@ -735,14 +707,6 @@
   code: 000157.SZ
   category: 周期/机械
   buy_price: 5.7
-- name: 工业富联
-  code: 601138.SH
-  category: 科技/电子
-  buy_price: 42
-- name: 天赐材料
-  code: 002709.SZ
-  category: 科技/新能源
-  buy_price: 24.5
 - name: 甘李药业
   code: 603087.SH
   category: 医药/创新药
@@ -755,10 +719,6 @@
   code: 002262.SZ
   category: 医药/创新药
   buy_price: 19.8
-- name: 阳光电源
-  code: 300274.SZ
-  category: 科技/新能源
-  buy_price: 63
 - name: 南山铝业
   code: 600219.SH
   category: 周期/有色
@@ -775,14 +735,6 @@
   code: 600339.SH
   category: 能源/油气设备
   buy_price: 2.9
-- name: 中航成飞
-  code: 302132.SZ
-  category: 军工/航空
-  buy_price: 30
-- name: 赣锋锂业
-  code: 002460.SZ
-  category: 科技/新能源
-  buy_price: 35
 - name: 卫星化学
   code: 002648.SZ
   category: 周期/化工
