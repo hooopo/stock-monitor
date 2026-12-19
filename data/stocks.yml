@@ -246,7 +246,7 @@
 - name: 大秦铁路
   code: 601006.SH
   category: 公用事业/铁路
-  buy_price: 4.44
+  buy_price: 4.4
 - name: 京沪高铁
   code: 601816.SH
   category: 公用事业/铁路客运
