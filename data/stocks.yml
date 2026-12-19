@@ -307,10 +307,6 @@
   code: 600031.SH
   category: 周期/机械
   buy_price: 15.8
-- name: 豪迈科技
-  code: 002595.SZ
-  category: 周期/机械
-  buy_price: 36.00
 - name: 潍柴动力
   code: 000338.SZ
   category: 周期/汽车零部件
@@ -391,22 +387,10 @@
   code: 600406.SH
   category: 电力设备/电网自动化
   buy_price: 21.5
-- name: 思源电气
-  code: 002028.SZ
-  category: 电力设备/一次设备
-  buy_price: 104
-- name: 中航光电
-  code: 002179.SZ
-  category: 军工/连接器
-  buy_price: 27.50
 - name: 牧原股份
   code: 002714.SZ
   category: 消费/农业
   buy_price: 38.5
-- name: 百济神州
-  code: 688235.SH
-  category: 医药/创新药
-  buy_price: 210
 - name: 迈瑞医疗
   code: 300760.SZ
   category: 医药/器械
@@ -443,18 +427,10 @@
   code: 600938.SH
   category: 能源/油气开采
   buy_price: 23.4
-- name: 杰瑞股份
-  code: 002353.SZ
-  category: 能源/油气设备
-  buy_price: 60.00
 - name: 中国中铁
   code: 601390.SH
   category: 周期/建筑
   buy_price: 4.1
-- name: 泰格医药
-  code: 300347.SZ
-  category: 医药/CRO
-  buy_price: 23
 - name: 老板电器
   code: 002508.SZ
   category: 消费/家电
@@ -591,10 +567,6 @@
   code: 01088.HK
   category: 周期/煤炭
   buy_price: 36
-- name: 兖矿能源
-  code: 01171.HK
-  category: 周期/煤炭
-  buy_price: 9.00
 - name: 中煤能源
   code: 01898.HK
   category: 周期/煤炭
@@ -623,10 +595,6 @@
   code: 01919.HK
   category: 周期/航运
   buy_price: 14.5
-- name: 安徽海螺水泥股份
-  code: 00914.HK
-  category: 周期/建材
-  buy_price: 13.80
 - name: 三一重工
   code: 06031.HK
   category: 周期/机械
@@ -691,14 +659,6 @@
   code: 000425.SZ
   category: 周期/机械
   buy_price: 6.4
-- name: 浙江鼎力
-  code: 603338.SH
-  category: 周期/机械
-  buy_price: 49
-- name: 博盈特焊
-  code: 301468.SZ
-  category: 周期/机械
-  buy_price: 17.5
 - name: 特变电工
   code: 600089.SH
   category: 电力设备/一次设备
@@ -711,10 +671,6 @@
   code: 603087.SH
   category: 医药/创新药
   buy_price: 62
-- name: 信立泰
-  code: 002294.SZ
-  category: 医药/创新药
-  buy_price: 28
 - name: 恩华药业
   code: 002262.SZ
   category: 医药/创新药
@@ -731,10 +687,6 @@
   code: 000690.SZ
   category: 电力/综合能源
   buy_price: 4.4
-- name: 中油工程
-  code: 600339.SH
-  category: 能源/油气设备
-  buy_price: 2.9
 - name: 卫星化学
   code: 002648.SZ
   category: 周期/化工
@@ -747,10 +699,6 @@
   code: 000598.SZ
   category: 公用事业/水务环保
   buy_price: 6.6
-- name: 凤凰传媒
-  code: 601928.SH
-  category: 科技/传媒出版
-  buy_price: 7.5
 - name: 云南白药
   code: 000538.SZ
   category: 医药/中药
@@ -825,14 +773,6 @@
   code: 002555.SZ
   category: 传媒/游戏
   buy_price: 14.8
-- name: 许继电气
-  code: 000400.SZ
-  category: 一次设备/电力设备
-  buy_price: 20
-- name: 中国巨石
-  code: 600176.SH
-  category: 周期/建材
-  buy_price: 21
 - name: 东宏股份
   code: 603856.SH
   category: 周期/建材
@@ -902,10 +842,6 @@
   code: 688050.SH
   category: 医药/器械
   buy_price: 35
-- name: 广汇能源
-  code: 600256.SH
-  category: 周期/油气
-  buy_price: 4.1
 - name: 山煤国际
   code: 600546.SH
   category: 周期/煤炭
@@ -914,10 +850,6 @@
   code: 601699.SH
   category: 周期/煤炭
   buy_price: 11.8
-- name: 国瓷材料
-  code: 300285.SZ
-  category: 周期/新材料
-  buy_price: 19
 - name: 华阳股份
   code: 600348.SH
   category: 周期/煤炭
@@ -931,10 +863,6 @@
   code: 600177.SH
   category: 消费/服装
   buy_price: 7.5
-- name: 宁波韵升
-  code: 600366.SH
-  category: 周期/有色
-  buy_price: 7
 - name: 重庆水务
   code: 601158.SH
   category: 公用事业/水务
@@ -955,10 +883,6 @@
   code: 600578.SH
   category: 电力/火电
   buy_price: 3.75
-- name: 北方稀土
-  code: 600111.SH
-  category: 周期/有色
-  buy_price: 19
 - name: 中国化学
   code: 601117.SH
   category: 建筑/工程
@@ -971,10 +895,6 @@
   code: 002948.SZ
   category: 银行/城商行
   buy_price: 5.3
-- name: 申通快递
-  code: 002468.SZ
-  category: 交通运输/快递
-  buy_price: 13.5
 - name: 中国船舶
   code: 600150.SH
   category: 军工/船舶
@@ -991,10 +911,6 @@
   code: 600028.SH
   category: 周期/油气
   buy_price: 4.95
-- name: 长城汽车
-  code: 601633.SH
-  category: 汽车/整车
-  buy_price: 12.5
 - name: 顺丰控股
   code: 002352.SZ
   category: 交通运输/快递
@@ -1023,10 +939,6 @@
   code: 603195.SH
   category: 消费/家电
   buy_price: 36
-- name: 航发动力
-  code: 600893.SH
-  category: 军工/航空
-  buy_price: 18
 - name: 北大荒
   code: 600598.SH
   category: 消费/农业
@@ -1047,10 +959,6 @@
   code: 00168.HK
   category: 消费/食品
   buy_price: 39
-- name: 农夫山泉
-  code: 09633.HK
-  category: 消费/食品
-  buy_price: 38
 - name: 电投能源
   code: 002128.SZ
   category: 周期/煤炭铝电
@@ -1059,10 +967,6 @@
   code: 600901.SH
   category: 金融/租赁
   buy_price: 6
-- name: 渤海租赁
-  code: 000415.SZ
-  category: 金融/租赁
-  buy_price: 3.65
 - name: 陕鼓动力
   code: 601369.SH
   category: 周期/机械
@@ -1075,26 +979,6 @@
   code: 600392.SH
   category: 周期/有色
   buy_price: 14.2
-- name: 中稀有色
-  code: 600259.SH
-  category: 周期/有色
-  buy_price: 27
-- name: 中国稀土
-  code: 000831.SZ
-  category: 周期/有色
-  buy_price: 15
-- name: 银河磁体
-  code: 300127.SZ
-  category: 周期/有色
-  buy_price: 12
-- name: 春秋航空
-  code: 601021.SH
-  category: 交通运输/航空
-  buy_price: 35
-- name: 正海磁材
-  code: 300224.SZ
-  category: 周期/有色
-  buy_price: 8
 - name: 卓越新能
   code: 688196.SH
   category: 能源/生物柴油
@@ -1107,14 +991,6 @@
   code: 000408.SZ
   category: 周期/化工
   buy_price: 53
-- name: 长华化学
-  code: 301518.SZ
-  category: 周期/化工
-  buy_price: 12.5
-- name: 钒钛股份
-  code: 000629.SZ
-  category: 周期/钢铁
-  buy_price: 1.65
 - name: 盛屯矿业
   code: 600711.SH
   category: 周期/有色
