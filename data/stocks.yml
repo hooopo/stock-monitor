@@ -970,7 +970,7 @@
 - name: 厦门银行
   code: 601187.SH
   category: 银行/城商行
-  buy_price: 5.9
+  buy_price: 5.32
 - name: 青岛银行
   code: 002948.SZ
   category: 银行/城商行
@@ -1058,7 +1058,7 @@
 - name: 电投能源
   code: 002128.SZ
   category: 周期/煤炭铝电
-  buy_price: 24.5
+  buy_price: 22.8
 - name: 江苏金租
   code: 600901.SH
   category: 金融/租赁
