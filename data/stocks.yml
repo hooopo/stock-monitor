@@ -395,10 +395,6 @@
   code: 300760.SZ
   category: 医药/器械
   buy_price: 150
-- name: 汇川技术
-  code: 300124.SZ
-  category: 周期/机械
-  buy_price: 49
 - name: 海天味业
   code: 603288.SH
   category: 消费/食品
@@ -411,10 +407,6 @@
   code: 600309.SH
   category: 周期/化工
   buy_price: 65
-- name: 江苏恒瑞医药
-  code: 600276.SH
-  category: 医药/创新药
-  buy_price: 41.00
 - name: 贵州茅台
   code: 600519.SH
   category: 消费/白酒
@@ -651,18 +643,10 @@
   code: 002379.SZ
   category: 周期/有色
   buy_price: 13.5
-- name: 盐湖股份
-  code: 000792.SZ
-  category: 周期/化工
-  buy_price: 21.5
 - name: 徐工机械
   code: 000425.SZ
   category: 周期/机械
   buy_price: 6.4
-- name: 特变电工
-  code: 600089.SH
-  category: 电力设备/一次设备
-  buy_price: 15.5
 - name: 中联重科
   code: 000157.SZ
   category: 周期/机械
@@ -838,10 +822,6 @@
   code: 002601.SZ
   category: 周期/化工
   buy_price: 10
-- name: 爱博医疗
-  code: 688050.SH
-  category: 医药/器械
-  buy_price: 35
 - name: 山煤国际
   code: 600546.SH
   category: 周期/煤炭
@@ -931,10 +911,6 @@
   code: 600436.SH
   category: 医药/中药
   buy_price: 95
-- name: 招商蛇口
-  code: 001979.SZ
-  category: 地产/开发
-  buy_price: 6.6
 - name: 公牛集团
   code: 603195.SH
   category: 消费/家电
@@ -971,10 +947,6 @@
   code: 601369.SH
   category: 周期/机械
   buy_price: 5.6
-- name: 厦门钨业
-  code: 600549.SH
-  category: 周期/有色
-  buy_price: 29
 - name: 盛和资源
   code: 600392.SH
   category: 周期/有色
@@ -991,14 +963,6 @@
   code: 000408.SZ
   category: 周期/化工
   buy_price: 53
-- name: 盛屯矿业
-  code: 600711.SH
-  category: 周期/有色
-  buy_price: 7.2
-- name: 招商南油
-  code: 601975.SH
-  category: 交通运输/航运
-  buy_price: 2.95
 - name: 九安医疗
   code: 002432.SZ
   category: 医药/器械
