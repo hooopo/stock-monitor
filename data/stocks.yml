@@ -742,11 +742,7 @@
 - name: 四川成渝
   code: 601107.SH
   category: 公用事业/高速
-  buy_price: 5.6
-- name: 四川成渝高速公路
-  code: 00107.HK
-  category: 公用事业/高速
-  buy_price: 4.7
+  buy_price: 4.85
 - name: 兴蓉环境
   code: 000598.SZ
   category: 公用事业/水务环保
