@@ -562,7 +562,7 @@
 - name: 安徽皖通高速公路
   code: 00995.HK
   category: 交运/高速
-  buy_price: 14.00
+  buy_price: 11.9
 - name: 东莞控股
   code: 000828.SZ
   category: 交运/高速
@@ -930,10 +930,6 @@
   code: 601857.SH
   category: 周期/油气
   buy_price: 9.3
-- name: 旭升集团
-  code: 603305.SH
-  category: 汽车/零部件
-  buy_price: 10.2
 
 - name: 雅戈尔
   code: 600177.SH
